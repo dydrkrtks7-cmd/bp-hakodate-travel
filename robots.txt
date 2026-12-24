@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://ahyeon-fullsalon-note.node-link.shop/sitemap.xml
 Sitemap: https://ahyeon-fullsalon-note.node-link.shop/sitemap-pages.xml
-
